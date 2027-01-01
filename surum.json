@@ -1,8 +1,8 @@
 {
  "ad": "Spagetti",
- "surum": 4,
- "dosya": "spagetti-4.pck",
- "sha256": "e33db5e14392df1bcae4b184bab19a2e3e91396d7889a632ce3909c4c0f7e2c3",
+ "surum": 5,
+ "dosya": "spagetti-5.pck",
+ "sha256": "0856f2fe69ec92f6b3fdda0344e588666a4420ad9e188fc97761bff9e8e542a7",
  "sahne": "res://gamehauze/acilis.tscn",
  "oyun": "res://main.tscn"
 }
